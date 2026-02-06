@@ -1,2 +1,7 @@
-# Ghost-Writer-AI
-Ghost writer can complete your unfinished scripts and sentences.
+title: Ghost Writer AI
+emoji: ✍️
+colorFrom: blue
+colorTo: indigo
+sdk: gradio
+app_file: app.py
+pinned: false
